@@ -1,5 +1,5 @@
 var
-  request = require("request"),
+  request = require("@cypress/request"),
   _ = require("lodash"),
   Agent = require('agentkeepalive'),
   HttpsAgent = require('agentkeepalive').HttpsAgent,

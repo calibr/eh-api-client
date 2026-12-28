@@ -16,10 +16,10 @@
   "author": "calibr <awcalibr@gmail.com>",
   "license": "ISC",
   "dependencies": {
+    "@cypress/request": "^4.0.1",
     "agentkeepalive": "^4.2.1",
-    "lodash": "^3.9.3",
-    "nodeify": "^1.0.1",
-    "request": "^2.73.0"
+    "lodash": "^4.18.1",
+    "nodeify": "^1.0.1"
   },
   "devDependencies": {
     "async": "^1.4.0",
